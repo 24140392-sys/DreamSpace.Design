@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Diseño Arquitectónico de una Casa Moderna</title>
+    <style>
+        body {
+            font-family: "Segoe UI", sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f5f5f5;
+            color: #333;
+        }
+
+
+        header {
+            background-color: #2c3e50;
+            color: white;
+            padding: 20px 0;
+            text-align: center;
+        }
+
+
+        nav {
+            background-color: #34495e;
+            text-align: center;
+            padding: 10px 0;
+        }
+
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 20px;
+            font-weight: bold;
+        }
+
+
+        nav a:hover {
+            color: #f1c40f;
+        }
+
+
+        section {
+            padding: 40px;
+            max-width: 1000px;
+            margin: auto;
+            background-color: white;
+            margin-top: 20px;
+            border-radius: 8px;
+        }
+
+
+        h2 {
+            color: #2c3e50;
+        }
+
+
+        .galeria {
+            display: flex;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+
+        .galeria img {
+            width: 48%;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+            transition: transform 0.3s;
+        }
+
+
+        .galeria img:hover {
+            transform: scale(1.05);
+        }
+
+
+        footer {
+            background-color: #2c3e50;
+            color: white;
+            text-align: center;
+            padding: 15px 0;
+            margin-top: 30px;
+        }
+    </style>
+</head>
+<body>
+
+
+    <header>
+        <h1>Diseño Arquitectónico de una Casa Moderna</h1>
+        <p>Explorando la armonía entre funcionalidad, estética y sostenibilidad</p>
+    </header>
+
+
+    <nav>
+        <a href="#concepto">Concepto</a>
+        <a href="#materiales">Materiales</a>
+        <a href="#galeria">Galería</a>
+        <a href="#contacto">Contacto</a>
+    </nav>
+
+
+    <section id="concepto">
+        <h2>Concepto del Diseño</h2>
+        <p>
+             El concepto arquitectónico de esta vivienda moderna parte de la premisa de crear un espacio que
+        combine funcionalidad, estética y sostenibilidad. La casa ha sido diseñada como una extensión del
+        entorno natural, priorizando la integración visual y física con el paisaje circundante. Su
+        volumetría simple y contemporánea busca transmitir serenidad y equilibrio, mientras que la
+        distribución espacial promueve la fluidez entre los ambientes interiores y exteriores.
+    </section>
+
+
+    <section id="materiales">
+        <h2>Materiales Utilizados</h2>
+        <ul>
+            <li><strong>Concreto aparente:</strong> Para dar una sensación moderna y sólida.</li>
+            <li><strong>Madera natural:</strong> Usada en revestimientos interiores y exteriores para calidez visual.</li>
+            <li><strong>Vidrio templado:</strong> Amplía los espacios y mejora la conexión con el entorno.</li>
+            <li><strong>Paneles solares:</strong> Para aprovechar energías renovables.</li>
+        </ul>
+    </section>
+
+
+    <section id="galeria">
+        <h2>Galería del Proyecto</h2>
+        <div class="galeria">
+            <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=800&q=80" alt="Fachada moderna de casa">
+            <img src="https://bihomes.es/app/uploads/2022/06/viviendas-prefabricadas-minimalistas@2x.jpg" alt="Interior minimalista">
+            <img src= "https://i.pinimg.com/1200x/97/6a/1f/976a1fa6f5d532022a12c61a4bf25017.jpg" alt="Sala iluminada">
+            <img src="https://i.pinimg.com/1200x/85/28/9a/85289a85f80cd09caabf96737b7e25ed.jpg" alt="Diseño de patio con jardín">
+        </div>
+    </section>
+
+
+    <section id="contacto">
+        <h2>Contacto</h2>
+        <p>Si deseas más información sobre este proyecto o una asesoría personalizada, completa el siguiente formulario:</p>
+        <form onsubmit="mostrarMensaje(event)">
+            <label>Nombre:</label><br>
+            <input type="text" id="nombre" required><br><br>
+
+
+            <label>Correo electrónico:</label><br>
+            <input type="email" id="correo" required><br><br>
+
+
+            <label>Mensaje:</label><br>
+            <textarea id="mensaje" rows="4" required></textarea><br><br>
+
+
+            <button type="submit">Enviar</button>
+        </form>
+    </section>
+
+
+    <footer>
+        <p>&copy; 2025 Diseño Arquitectónico Moderno | Todos los derechos reservados</p>
+    </footer>
+
+
+    <script>
+        function mostrarMensaje(event) {
+            event.preventDefault();
+            alert("Gracias por tu mensaje. Nos pondremos en contacto pronto.");
+            document.querySelector("form").reset();
+        }
+    </script>
+
+
+</body>
+</html>
+</body>
+</html>
+            
+
+
+
